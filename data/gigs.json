@@ -1,6 +1,13 @@
 [
   {
     "band": "Real Big Top",
+    "date": "2027-01-31",
+    "venue": "The 4th Horseman",
+    "city": "Long Beach, CA",
+    "source": "Google Calendar"
+  },
+  {
+    "band": "Real Big Top",
     "date": "2027-02-05",
     "venue": "The Redwood Bar & Grill",
     "city": "Los Angeles, CA",
