@@ -26,5 +26,12 @@
     "venue": "Doll Hut",
     "city": "Anaheim, CA",
     "source": "Google Calendar"
+  },
+  {
+    "band": "Real Big Top",
+    "date": "2027-06-25",
+    "venue": "Three Star Punk Bar",
+    "city": "Las Vegas, NV",
+    "source": "Google Calendar"
   }
 ]
